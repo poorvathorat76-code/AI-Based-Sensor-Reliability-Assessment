@@ -19,6 +19,22 @@ The project is also editable in VS Code. Open the extracted project root folder.
 3. **AI diagnosis** — gives one unified verdict based on conditional sensor relationships, the strongest sensor mismatch, the whole-pattern Isolation Forest score and up to 30 seconds of authentic follow-up data. Sensor count does not determine the verdict.
 4. **Maintenance** — counts repeated what-if anomaly events per sensor and calculates a transparent advisory priority index. It recommends inspection/calibration checks; it does not claim a verified probability that a sensor must be replaced.
 
+
+## Screenshots
+
+### Digital Twin
+![Digital Twin](docs/screenshots/digital_twin.png)
+
+### Sensor Readings
+![Sensor Readings](docs/screenshots/Sensor_monitor.png)
+
+### AI Diagnosis
+![AI Diagnosis](docs/screenshots/diagnosis.png)
+
+### Maintenance
+![Maintenance](docs/screenshots/maintainence.png)
+
+
 ## Authentic dataset and sensor channels
 
 The included archive is the UCI **Condition Monitoring of Hydraulic Systems** dataset from ZeMA gGmbH. It contains 2,205 authentic 60-second operating cycles from an experimental hydraulic test rig.
