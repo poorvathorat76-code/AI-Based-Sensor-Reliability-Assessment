@@ -1,0 +1,65 @@
+{
+  "dataset": "UCI Condition Monitoring of Hydraulic Systems",
+  "cycles": 2205,
+  "features": 255,
+  "ml_models": [
+    {
+      "name": "Random Forest \u2014 joint component-condition classifier",
+      "purpose": "One multiclass model predicts the four labelled component conditions together",
+      "joint_classes": 144,
+      "metrics": {
+        "cooler_condition": {
+          "accuracy_random_holdout": 1.0,
+          "macro_f1_random_holdout": 1.0,
+          "classes": [
+            3,
+            20,
+            100
+          ]
+        },
+        "valve_condition": {
+          "accuracy_random_holdout": 0.9864,
+          "macro_f1_random_holdout": 0.9851,
+          "classes": [
+            73,
+            80,
+            90,
+            100
+          ]
+        },
+        "pump_leakage": {
+          "accuracy_random_holdout": 1.0,
+          "macro_f1_random_holdout": 1.0,
+          "classes": [
+            0,
+            1,
+            2
+          ]
+        },
+        "accumulator_pressure": {
+          "accuracy_random_holdout": 0.9932,
+          "macro_f1_random_holdout": 0.993,
+          "classes": [
+            90,
+            100,
+            115,
+            130
+          ]
+        }
+      }
+    },
+    {
+      "name": "Sensor-snapshot Isolation Forest",
+      "purpose": "Detect unusual synchronized patterns across all 14 physical sensor channels",
+      "training_snapshots": 132300,
+      "features_per_snapshot": 15,
+      "validation_note": "Unsupervised anomaly score; not a sensor-failure probability."
+    }
+  ],
+  "evaluation": "Stratified random 80/20 holdout by joint component-condition state. This is an internal dataset benchmark, not external-machine validation.",
+  "limitations": [
+    "The dataset labels component condition, not individual sensor faults.",
+    "Sensor-level what-if interpretation uses transparent cross-sensor, historical and temporal evidence.",
+    "Maintenance priority is an evidence-based advisory index, not a trained probability of replacement."
+  ]
+}
