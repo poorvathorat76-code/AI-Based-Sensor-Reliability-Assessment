@@ -20,6 +20,7 @@ The project is also editable in VS Code. Open the extracted project root folder.
 4. **Maintenance** — counts repeated what-if anomaly events per sensor and calculates a transparent advisory priority index. It recommends inspection/calibration checks; it does not claim a verified probability that a sensor must be replaced.
 
 
+
 ## Screenshots
 
 ### Digital Twin
@@ -33,6 +34,7 @@ The project is also editable in VS Code. Open the extracted project root folder.
 
 ### Maintenance
 ![Maintenance](docs/screenshots/maintainence.png)
+
 
 
 ## Authentic dataset and sensor channels
