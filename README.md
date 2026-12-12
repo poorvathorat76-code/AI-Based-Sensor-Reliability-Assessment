@@ -24,16 +24,16 @@ The project is also editable in VS Code. Open the extracted project root folder.
 ## Screenshots
 
 ### Digital Twin
-![Digital Twin](docs/screenshots/digital_twin.png)
+![Digital Twin](docs/screenshots/digital_twin.PNG)
 
 ### Sensor Readings
-![Sensor Readings](docs/screenshots/Sensor_monitor.png)
+![Sensor Readings](docs/screenshots/Sensor_monitor.PNG)
 
 ### AI Diagnosis
-![AI Diagnosis](docs/screenshots/diagnosis.png)
+![AI Diagnosis](docs/screenshots/diagnosis.PNG)
 
 ### Maintenance
-![Maintenance](docs/screenshots/maintainence.png)
+![Maintenance](docs/screenshots/maintainence.PNG)
 
 
 
